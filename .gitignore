@@ -1,0 +1,13 @@
+# Never commit real money data. Bank exports and backups stay on your device.
+*.csv
+!sample/sample-transactions.csv
+*.ofx
+*.qfx
+*.qif
+*.xls
+*.xlsx
+*.pdf
+budget-backup-*
+
+node_modules/
+.DS_Store

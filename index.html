@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Tells the browser to refuse every outgoing request and anything loaded from another website. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Budget</title>
+  <meta name="description" content="A private budget dashboard that keeps its data on your device.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#123c33">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Budget">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <noscript><p class="plain-message">This dashboard needs JavaScript. Turn it on for this site and reload the page.</p></noscript>
+  <div id="root"></div>
+  <div id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="vendor/papaparse.min.js"></script>
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/crypto.js"></script>
+  <script src="js/sample.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/import.js"></script>
+  <script src="js/view-dashboard.js"></script>
+  <script src="js/view-transactions.js"></script>
+  <script src="js/view-budgets.js"></script>
+  <script src="js/view-goals.js"></script>
+  <script src="js/view-settings.js"></script>
+  <script src="js/lock.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
